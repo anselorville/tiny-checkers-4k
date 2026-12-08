@@ -52,7 +52,7 @@ def ap(b,t):
  b[t[-1]]=2*(1 if p>0 else -1) if p*p==1 and t[-1]//4==(7 if p>0 else 0) else p
  return b
 class D(Exception):pass
-T={};N=[0];L=15000;H=[0]*1024
+T={};N=[0];L=17000;H=[0]*1024
 def qs(b,w,a,c):
  N[0]+=1
  if N[0]>L:raise D
@@ -107,7 +107,7 @@ def choose(pos,legal):
  rt=[([sqidx(x[i:i+2]) for i in range(0,len(x),2)],x) for x in legal]
  rt.sort(key=lambda x:-len(x[0]))
  sc=[0]*len(rt);best=rt[0][1]
- for d in range(1,13):
+ for d in range(1,14):
   N[0]=0
   try:
    a=-10**9
